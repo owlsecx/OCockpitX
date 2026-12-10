@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocockpitx"
+version = "1.0.1"
+description = "Offline, read-only Cockpit web console configuration auditor — cockpit.conf, TLS, PAM, polkit, exposure; CWE / ATT&CK and SARIF"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["cockpit", "web-console", "tls", "pam", "polkit", "hardening", "security", "audit", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Systems Administration",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+ocockpitx = "ocockpitx.__main__:main"
+
+[tool.setuptools]
+packages = ["ocockpitx"]

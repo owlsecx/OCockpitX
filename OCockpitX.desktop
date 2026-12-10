@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OCockpitX
+Comment=Offline Cockpit web console configuration hardening auditor
+Exec=OCockpitX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OWeb;
+Keywords=OCockpitX;owlsec;security;cockpit;web-console;tls;pam;polkit;hardening;
+StartupNotify=true
