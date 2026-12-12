@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ocockpitx"
-version = "1.0.1"
+version = "1.0"
 description = "Offline, read-only Cockpit web console configuration auditor — cockpit.conf, TLS, PAM, polkit, exposure; CWE / ATT&CK and SARIF"
 readme = "README.md"
 requires-python = ">=3.8"

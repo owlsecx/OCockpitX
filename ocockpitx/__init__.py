@@ -5,7 +5,7 @@
 # auth schemes and network exposure. Never runs commands or touches the
 # network. Standard library only, with a built-in DER/X.509 parser.
 
-__version__ = "1.0.1"
+__version__ = "1.0"
 __author__  = "khaled.s.haddad"
 __website__ = "owlsec.org"
 __license__ = "GPL-3.0"
